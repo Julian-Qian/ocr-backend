@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+paddleocr
+paddlepaddle
+opencv-python
+python-multipart
+numpy
+pillow
+aiofiles
+pydantic-settings
+pytesseract 
